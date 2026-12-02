@@ -9,6 +9,8 @@ def main():
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
     os.chmod(path, 0o644)
+    # Echo the line so the harness log shows exactly what was graded.
+    print(LINE)
 
 if __name__ == "__main__":
     main()
